@@ -17,7 +17,7 @@ two runs produce byte-identical output.
 
 import os
 
-LINE = "I pressed Ctrl-Z. Nothing happened. I pressed it 12 more times, just to be thorough."
+LINE = "The replica has a copy \u2014 it's three seconds behind prod. Prod is gone, so now it's three seconds behind nothing."
 
 # The sealed gate accepts UTF-8 text of 1 to 140 characters only.
 # Fail loudly here rather than ever writing an entry the gate refuses.
